@@ -36,6 +36,7 @@
 - [AI and Data Privacy for Indian Businesses](https://infohq.in/blogs/ai/ai-data-privacy-for-businesses/): Compliance with India's DPDP Act 2023 when building and deploying AI models and chatbots.
 
 ### Web & Mobile App Development
+- [Hospital & Medical Store Website + QR Code Rule in India: Complete Compliance Guide](https://infohq.in/blogs/web/hospital-medical-store-website-qr-rule-india/): Breakdown of UP FSDA, NPPA/DPCO, and Clinical Establishments Act transparency rules—mandatory weekly stock lists, PTR vs PTC pricing, drug license and pharmacist details, and counter QR codes.
 - [Why Is My Website Not Getting Customers? (9 Problems & Fixes)](https://infohq.in/blogs/web/website-not-getting-customers/): Practical website conversion optimization audit addressing trust, mobile speed, clear headlines, and form abandonment.
 - [Website Development Cost in India (2026 Guide)](https://infohq.in/blogs/web/website-development-cost-india/): Transparent price breakdown across landing pages, custom business websites, and SaaS web apps.
 - [Mobile App Development Cost in India (2026 Guide)](https://infohq.in/blogs/web/mobile-app-development-cost-india/): Budgeting guide for Android, iOS, and cross-platform apps with feature cost factors.

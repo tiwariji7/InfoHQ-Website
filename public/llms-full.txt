@@ -195,3 +195,7 @@ InfoHQ (legal identifier: InfoHQ, founded 2025 by Shivam Tiwari) is an engineeri
     - URL: https://infohq.in/blogs/ai/sehat-smartcare-ai-healthcare-assistant/
     - Key Insight: Full architectural teardown of an Android healthcare assistant integrating II-Medical-8B LLM, FAISS dense vector search, RAG, Tesseract OCR medical lab report parsing, and multilingual Hindi/English speech interaction.
 
+22. **Hospital & Medical Store Website + QR Code Rule in India: Complete Compliance Guide**
+    - URL: https://infohq.in/blogs/web/hospital-medical-store-website-qr-rule-india/
+    - Key Insight: Practical compliance guide covering UP FSDA hospital-attached pharmacy website and counter QR code mandates, weekly medicine stock lists, PTR vs PTC pricing disclosure, drug license and pharmacist credentials, NPPA/DPCO online price rules, and Clinical Establishments Act rate lists.
+
