@@ -63,6 +63,8 @@ If any of that sounds like your situation, RAG is usually the right foundation, 
 
 A typical RAG system has a few core pieces working together. Your documents are broken into chunks and converted into vector embeddings (a numerical representation of meaning, not just keywords). Those are stored in a vector database for fast semantic search, with tools like FAISS or pgvector as common choices. The database is connected to an LLM API that generates the final answer once relevant chunks are retrieved. Getting the chunking, retrieval accuracy, and prompt design right is where the real engineering work happens. A RAG system built carelessly can still retrieve the wrong context and produce a confident wrong answer, so the implementation details matter as much as the concept.
 
+If you want to connect private PDFs, policies, or support wikis to a reliable AI assistant, explore InfoHQ's [AI & Intelligent Systems](/services/ai-intelligent-systems/) services, see how we applied RAG in our [SeHAT SmartCare AI case study](/portfolio/sehat-smartcare/), or [discuss your RAG architecture with our team](/contact/).
+
 ## Frequently Asked Questions
 
 **Is RAG the same as fine-tuning a model?**

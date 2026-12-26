@@ -1,0 +1,425 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Button from '../components/Button.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import { contactConfig } from '../data/contactConfig';
+import { CheckCircle2, QrCode, FileSpreadsheet, ShieldCheck, Globe, Smartphone } from 'lucide-astro';
+
+const meta = {
+  title: 'Hospital & Medical Store Compliance Website + QR Code | InfoHQ',
+  description: 'Get an inspection-ready Hospital or Medical Store website with counter QR code, weekly medicine stock upload, PTR/PTC pricing display, drug license & pharmacist details. Built for UP, Pune & pan-India.',
+  keywords: 'hospital pharmacy website development India, medical store website QR code UP FSDA, pharmacy compliance website, PTR PTC price display website, medical store website Prayagraj, medical store website Pune, weekly medicine stock list portal'
+};
+
+const whatsappMsg = encodeURIComponent('Hi InfoHQ, I want a compliance website with QR code and stock list for my hospital/medical store.');
+const whatsappUrl = `https://wa.me/${contactConfig.whatsappNumber}?text=${whatsappMsg}`;
+
+const features = [
+  {
+    icon: FileSpreadsheet,
+    title: 'Weekly Medicine Stock List (CSV / Excel)',
+    desc: 'Export your stock sheet from Marg, Busy, Vyapar, or Excel and upload it in minutes. Displays Brand, Generic/Salt, Manufacturer, Pack Size, and an automatic "Last Updated" date.'
+  },
+  {
+    icon: ShieldCheck,
+    title: 'PTR, PTC & MRP Price Transparency',
+    desc: 'Clear side-by-side display of Purchase Price (PTR), Sale Price (PTC), and MRP for hospital-attached and in-patient pharmacies to meet UP FSDA and state transparency directives.'
+  },
+  {
+    icon: QrCode,
+    title: 'Printable Counter QR Code Standee',
+    desc: 'A high-resolution, print-ready QR code linked permanently to your public domain—distinct from your UPI payment QR—ready for acrylic counter standees and wall posters.'
+  },
+  {
+    icon: CheckCircle2,
+    title: 'Drug License & Pharmacist Profile',
+    desc: 'Dedicated compliance section showcasing Form 20/21/20B/21B license numbers, validity dates, firm address, registered pharmacist photo, council registration ID, and duty timings.'
+  },
+  {
+    icon: Smartphone,
+    title: 'No-Login, Mobile-First Access',
+    desc: 'Patients and inspecting Drug Inspectors can scan the QR code on any smartphone and view live stock, rates, and credentials instantly—with zero login, signup, or OTP walls.'
+  },
+  {
+    icon: Globe,
+    title: 'Bilingual Rate Lists (English + Hindi)',
+    desc: 'Optional Hindi and English service/package rate lists for hospitals, nursing homes, and diagnostic centres aligned with the Clinical Establishments Act guidelines.'
+  }
+];
+
+const faqs = [
+  {
+    q: 'Who needs a hospital or medical store compliance website with a QR code?',
+    a: 'Under state directives like UP FSDA, hospital-attached and in-patient medical stores (and retail pharmacies covered under state inspection drives) must maintain a public compliance webpage linked to a counter QR code. Separately, online pharmacies across India must display medicine prices under NPPA / DPCO rules.'
+  },
+  {
+    q: 'How do we update the medicine stock list every week?',
+    a: 'You receive a simple stock-upload workflow where you can refresh your list from an Excel or CSV export (including Brand, Generic/Salt, Manufacturer, PTR, PTC, and MRP). The page automatically shows the latest updated date.'
+  },
+  {
+    q: 'Do we get ownership of the domain and website?',
+    a: 'Yes. Like every InfoHQ project, you get 100% ownership of your website code, domain setup, and data—with zero hidden vendor lock-in.'
+  },
+  {
+    q: 'Can you build this for stores in Prayagraj, Pune, and other cities?',
+    a: 'Yes. InfoHQ is headquartered in Prayagraj, Uttar Pradesh with active operations in Pune, Maharashtra, and we deliver hospital and pharmacy compliance websites across India.'
+  }
+];
+
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': 'https://infohq.in/hospital-medical-store-website/#service',
+      name: 'Hospital & Medical Store Compliance Website + QR Code',
+      serviceType: 'Healthcare & Pharmacy Compliance Web Development',
+      url: 'https://infohq.in/hospital-medical-store-website/',
+      provider: {
+        '@id': 'https://infohq.in/#organization'
+      },
+      areaServed: 'IN',
+      description: meta.description
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://infohq.in/' },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://infohq.in/services/' },
+        { '@type': 'ListItem', position: 3, name: 'Hospital & Medical Store Website', item: 'https://infohq.in/hospital-medical-store-website/' }
+      ]
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a
+        }
+      }))
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  keywords={meta.keywords}
+  canonical="https://infohq.in/hospital-medical-store-website/"
+  ogImage="/og/blogs/hospital-medical-store-website-qr-rule-india-og.webp"
+  customSchema={pageSchema}
+>
+  <section class="section compliance-hero" aria-labelledby="compliance-heading">
+    <div class="container">
+      <div class="compliance-hero-inner">
+        <span class="compliance-eyebrow">UP FSDA &bull; NPPA / DPCO &bull; Clinical Establishments Ready</span>
+        <h1 id="compliance-heading" class="compliance-title">
+          Hospital &amp; Medical Store <span class="text-gradient">Compliance Website &amp; QR Code</span>
+        </h1>
+        <p class="compliance-subtitle">
+          Launch a fast, public, no-login website for your hospital, clinic, pharmacy, or medical store—complete with a searchable weekly medicine stock list, PTR vs. PTC pricing display, drug license &amp; pharmacist details, and a print-ready counter QR code.
+        </p>
+        <div class="compliance-ctas">
+          <Button variant="primary" size="lg" href="/contact/" label="Request Setup & Quote" icon="arrow" />
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="compliance-wa-btn">
+            Chat on WhatsApp &rarr;
+          </a>
+        </div>
+        <p class="compliance-guide-link">
+          Want to understand the full rules first? Read our{' '}
+          <a href="/blogs/web/hospital-medical-store-website-qr-rule-india/">Hospital &amp; Medical Store Website + QR Code Compliance Guide</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section compliance-features" aria-labelledby="included-heading">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 id="included-heading">Everything Included in Your <span class="text-gradient">Compliance Portal</span></h2>
+        <p>Built cleanly for fast mobile QR scans during patient visits and district FDA inspections.</p>
+      </div>
+
+      <div class="compliance-grid">
+        {features.map((f) => {
+          const Icon = f.icon;
+          return (
+            <div class="card compliance-card">
+              <div class="compliance-icon-wrap" aria-hidden="true">
+                <Icon size={22} />
+              </div>
+              <h3>{f.title}</h3>
+              <p>{f.desc}</p>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="section compliance-process" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 id="process-heading">Simple 3-Step <span class="text-gradient">Launch Process</span></h2>
+        <p>No complicated dashboards or heavy software to learn.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="card step-card">
+          <span class="step-num">01</span>
+          <h3>Share Your Details</h3>
+          <p>Send your Drug License details, pharmacist name/registration/photo, hospital/store address, and your current medicine stock Excel/CSV file.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">02</span>
+          <h3>We Build &amp; Deploy</h3>
+          <p>InfoHQ builds your fast, mobile-first compliance website on your own domain with searchable stock, PTR/PTC columns, and license display.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">03</span>
+          <h3>Print Your Counter QR</h3>
+          <p>Place your print-ready QR code standee at the billing/dispensing counter. Patients and inspectors can scan and verify live details immediately.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section compliance-faq" aria-labelledby="faq-heading">
+    <div class="container faq-narrow">
+      <div class="section-header text-center">
+        <h2 id="faq-heading">Frequently Asked <span class="text-gradient">Questions</span></h2>
+      </div>
+      <div class="faq-list">
+        {faqs.map((item) => (
+          <div class="card faq-item">
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <FinalCTA />
+</BaseLayout>
+
+<style>
+  .compliance-hero {
+    padding-top: clamp(6.5rem, 11vw, 9rem);
+    padding-bottom: clamp(3rem, 6vw, 4.5rem);
+    background: var(--color-bg-page);
+  }
+
+  .compliance-hero-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .compliance-eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    background: var(--color-primary-subtle);
+    border: 1px solid var(--color-border-card);
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+  }
+
+  .compliance-title {
+    font-size: clamp(2.1rem, 4.8vw, 3.4rem);
+    line-height: 1.15;
+    color: var(--color-text-heading);
+    margin: 0 0 1.25rem;
+  }
+
+  .compliance-subtitle {
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+    line-height: 1.7;
+    color: var(--color-text-body);
+    margin: 0 auto 2rem;
+    max-width: 720px;
+  }
+
+  .compliance-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .compliance-wa-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-border-card);
+    background: #FFFFFF;
+    color: var(--color-text-heading);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .compliance-wa-btn:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-1px);
+  }
+
+  .compliance-guide-link {
+    font-size: 0.92rem;
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+
+  .compliance-guide-link a {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .compliance-features {
+    background: var(--color-bg-section);
+  }
+
+  .compliance-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .compliance-card {
+    padding: 1.75rem;
+    background: #FFFFFF;
+    border: 1px solid var(--color-border-card);
+    border-radius: var(--radius-xl);
+  }
+
+  .compliance-icon-wrap {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--color-primary-subtle);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .compliance-card h3 {
+    font-size: 1.1rem;
+    color: var(--color-text-heading);
+    margin: 0 0 0.5rem;
+  }
+
+  .compliance-card p {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--color-text-body);
+    margin: 0;
+  }
+
+  .compliance-process {
+    background: var(--color-bg-page);
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .step-card {
+    padding: 1.75rem;
+    background: #FFFFFF;
+    border: 1px solid var(--color-border-card);
+    border-radius: var(--radius-xl);
+  }
+
+  .step-num {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    background: var(--color-primary-subtle);
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.9rem;
+  }
+
+  .step-card h3 {
+    font-size: 1.12rem;
+    color: var(--color-text-heading);
+    margin: 0 0 0.5rem;
+  }
+
+  .step-card p {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--color-text-body);
+    margin: 0;
+  }
+
+  .compliance-faq {
+    background: var(--color-bg-section);
+  }
+
+  .faq-narrow {
+    max-width: 820px;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .faq-item {
+    padding: 1.5rem 1.75rem;
+    background: #FFFFFF;
+    border: 1px solid var(--color-border-card);
+    border-radius: var(--radius-xl);
+  }
+
+  .faq-item h3 {
+    font-size: 1.05rem;
+    color: var(--color-text-heading);
+    margin: 0 0 0.5rem;
+  }
+
+  .faq-item p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--color-text-body);
+    margin: 0;
+  }
+
+  @media (max-width: 960px) {
+    .compliance-grid,
+    .steps-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .compliance-grid,
+    .steps-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
